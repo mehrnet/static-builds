@@ -65,14 +65,14 @@ This repo's own `radar-wg` wrapper (`tools/wireguard-go`), vendoring upstream [w
 
 Static build of upstream [amnezia-vpn/amneziawg-go](https://github.com/amnezia-vpn/amneziawg-go), the userspace AmneziaWG daemon (a wireguard-go fork with DPI-evading obfuscation). CGO-free, fully static, no kernel module required. linux/amd64 + linux/arm64.
 
-- **Latest version:** `v3.1.20261116`
-- **Last updated:** 2026-11-12T14:23:56Z
-- **Release:** https://github.com/mehrnet/static-builds/releases/tag/amneziawg-go-v3.1.20261116
+- **Latest version:** `v3.1.20261221`
+- **Last updated:** 2026-12-07T20:25:02Z
+- **Release:** https://github.com/mehrnet/static-builds/releases/tag/amneziawg-go-v3.1.20261221
 
 | Platform | Download |
 |---|---|
-| linux/amd64 | [amneziawg-go_3.1.20261116_linux_amd64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/amneziawg-go-v3.1.20261116/amneziawg-go_3.1.20261116_linux_amd64.tar.gz) |
-| linux/arm64 | [amneziawg-go_3.1.20261116_linux_arm64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/amneziawg-go-v3.1.20261116/amneziawg-go_3.1.20261116_linux_arm64.tar.gz) |
+| linux/amd64 | [amneziawg-go_3.1.20261221_linux_amd64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/amneziawg-go-v3.1.20261221/amneziawg-go_3.1.20261221_linux_amd64.tar.gz) |
+| linux/arm64 | [amneziawg-go_3.1.20261221_linux_arm64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/amneziawg-go-v3.1.20261221/amneziawg-go_3.1.20261221_linux_arm64.tar.gz) |
 
 ### amneziawg-tools
 
