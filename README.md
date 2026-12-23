@@ -21,19 +21,19 @@ This file is regenerated automatically after every workflow run
 
 Re-hosted static build of [XTLS/Xray-core](https://github.com/XTLS/Xray-core), unpacked from upstream's own official release assets -- not rebuilt from source.
 
-- **Latest version:** `v26.11.9`
-- **Last updated:** 2026-11-06T11:29:37Z
-- **Release:** https://github.com/mehrnet/static-builds/releases/tag/xray-v26.11.9
+- **Latest version:** `v26.12.22`
+- **Last updated:** 2026-12-22T11:34:52Z
+- **Release:** https://github.com/mehrnet/static-builds/releases/tag/xray-v26.12.22
 
 | Platform | Download |
 |---|---|
-| darwin/amd64 | [xray_26.11.9_darwin_amd64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.11.9/xray_26.11.9_darwin_amd64.tar.gz) |
-| darwin/arm64 | [xray_26.11.9_darwin_arm64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.11.9/xray_26.11.9_darwin_arm64.tar.gz) |
-| linux/amd64 | [xray_26.11.9_linux_amd64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.11.9/xray_26.11.9_linux_amd64.tar.gz) |
-| linux/arm | [xray_26.11.9_linux_arm.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.11.9/xray_26.11.9_linux_arm.tar.gz) |
-| linux/arm64 | [xray_26.11.9_linux_arm64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.11.9/xray_26.11.9_linux_arm64.tar.gz) |
-| windows/amd64 | [xray_26.11.9_windows_amd64.zip](https://github.com/mehrnet/static-builds/releases/download/xray-v26.11.9/xray_26.11.9_windows_amd64.zip) |
-| windows/arm64 | [xray_26.11.9_windows_arm64.zip](https://github.com/mehrnet/static-builds/releases/download/xray-v26.11.9/xray_26.11.9_windows_arm64.zip) |
+| darwin/amd64 | [xray_26.12.22_darwin_amd64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.12.22/xray_26.12.22_darwin_amd64.tar.gz) |
+| darwin/arm64 | [xray_26.12.22_darwin_arm64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.12.22/xray_26.12.22_darwin_arm64.tar.gz) |
+| linux/amd64 | [xray_26.12.22_linux_amd64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.12.22/xray_26.12.22_linux_amd64.tar.gz) |
+| linux/arm | [xray_26.12.22_linux_arm.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.12.22/xray_26.12.22_linux_arm.tar.gz) |
+| linux/arm64 | [xray_26.12.22_linux_arm64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/xray-v26.12.22/xray_26.12.22_linux_arm64.tar.gz) |
+| windows/amd64 | [xray_26.12.22_windows_amd64.zip](https://github.com/mehrnet/static-builds/releases/download/xray-v26.12.22/xray_26.12.22_windows_amd64.zip) |
+| windows/arm64 | [xray_26.12.22_windows_arm64.zip](https://github.com/mehrnet/static-builds/releases/download/xray-v26.12.22/xray_26.12.22_windows_arm64.zip) |
 
 ### openvpn
 
