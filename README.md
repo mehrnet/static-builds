@@ -91,14 +91,14 @@ Static build of [amnezia-vpn/amneziawg-tools](https://github.com/amnezia-vpn/amn
 
 Portable accel-ppp build from [accel-ppp/accel-ppp](https://github.com/accel-ppp/accel-ppp) against musl (Alpine): daemon, accel-cmd, plugins, libtriton, musl loader and runtime libraries under bin/ and lib/. Host L2TP/PPP/xfrm kernel modules are still required for live sessions.
 
-- **Latest version:** `1.15.0`
-- **Last updated:** 2026-11-12T13:13:24Z
-- **Release:** https://github.com/mehrnet/static-builds/releases/tag/accel-ppp-1.15.0
+- **Latest version:** `1.15.1`
+- **Last updated:** 2026-12-31T10:43:50Z
+- **Release:** https://github.com/mehrnet/static-builds/releases/tag/accel-ppp-1.15.1
 
 | Platform | Download |
 |---|---|
-| linux/amd64 | [accel-ppp_1.15.0_linux_amd64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/accel-ppp-1.15.0/accel-ppp_1.15.0_linux_amd64.tar.gz) |
-| linux/arm64 | [accel-ppp_1.15.0_linux_arm64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/accel-ppp-1.15.0/accel-ppp_1.15.0_linux_arm64.tar.gz) |
+| linux/amd64 | [accel-ppp_1.15.1_linux_amd64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/accel-ppp-1.15.1/accel-ppp_1.15.1_linux_amd64.tar.gz) |
+| linux/arm64 | [accel-ppp_1.15.1_linux_arm64.tar.gz](https://github.com/mehrnet/static-builds/releases/download/accel-ppp-1.15.1/accel-ppp_1.15.1_linux_arm64.tar.gz) |
 
 ### strongswan
 
